@@ -17,8 +17,7 @@
   - [Edición de Perfil](#edición-de-perfil)
   - [Error 403](#error-403)
   - [Error 404](#error-404)
-- [Guías de Implementación](#guías-de-implementación)
-- [Principios de Diseño](#principios-de-diseño)
+
 
 ## 📝 Introducción
 
