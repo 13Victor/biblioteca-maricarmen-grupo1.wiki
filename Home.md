@@ -28,13 +28,13 @@ Estilo: Simple, moderna y altamente legible
 <img width="1026" alt="image" src="https://github.com/user-attachments/assets/d52619f3-d391-4199-8cd8-0a15035a0570" />
 
 ### Dashboard con permisos para importar CSV:
-<img width="1026" alt="image" src="https://github.com/user-attachments/assets/a5e0e75c-8305-4cf9-8d21-e15ce255c1e2" />
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/bb41a708-8810-4b6d-906b-90473aad6587" />
 
 ### Dashboard búsqueda de documentos:
 <img width="1026" alt="image" src="https://github.com/user-attachments/assets/9b704719-daf3-4893-b827-faf139f86816" />
 
 ### Dashboard Login:
-<img width="1026" alt="image" src="https://github.com/user-attachments/assets/c6d28bf0-916b-49de-b294-d1392b42edaa" />
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/984fc150-8afb-406d-a58f-14d78550c3c4" />
 
 ### Dashboard Editar Perfil:
-<img width="1026" alt="image" src="https://github.com/user-attachments/assets/15571615-32cc-489a-9547-67637295c1cc" />
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/20cb8dbb-3381-4ab4-8b33-48a8e4f8c170" />
