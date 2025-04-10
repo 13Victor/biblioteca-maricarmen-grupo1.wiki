@@ -17,7 +17,7 @@
   - [Edición de Perfil](#edición-de-perfil)
   - [Error 403](#error-403)
   - [Error 404](#error-404)
-- [Iniciar Sesión](#-iniciar-sesion)
+- [Iniciar Sesión](#-iniciar-sesión)
 - [Importar Usuarios](#-importación-masiva-de-usuarios-csv)
 
 ## 📝 Introducción
