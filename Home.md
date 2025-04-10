@@ -17,7 +17,8 @@
   - [Edición de Perfil](#edición-de-perfil)
   - [Error 403](#error-403)
   - [Error 404](#error-404)
-- [Importar Usuarios](#importar-usuarios)
+- [Iniciar Sesión](#-iniciar-sesion)
+- [Importar Usuarios](#-importación-masiva-de-usuarios-csv)
 
 ## 📝 Introducción
 
@@ -123,6 +124,15 @@ Elegimos **Inter** por sus características excepcionales:
 <div align="center">
   <img width="90%" alt="Error 404" src="https://github.com/user-attachments/assets/1caefe47-d4a2-4457-a105-78115a320b02" />
 </div>
+
+# 🔐 **Iniciar Sesión**
+
+Esta aplicación permite iniciar sesión con tres roles distintos: **Usuario**, **Bibliotecario** y **Administrador**. Cada rol tiene diferentes permisos dentro del sistema:
+
+- **Usuario:** Puede consultar el catálogo y editar su perfil.  
+- **Bibliotecario:** Puede añadir ejemplares para su centro.  
+- **Administrador:** Tiene permisos para editar cualquier información del sistema.
+
 
 # 📝 **Importación Masiva de Usuarios (CSV)**
 
