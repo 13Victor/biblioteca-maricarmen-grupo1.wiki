@@ -5,7 +5,7 @@
 ## 📋 Índice de contenidos
 
 - [Introducción](#introducción)
-- [Identidad Visual](#identidad-visual)
+- [Look & Feel](#identidad-visual)
   - [Objetivo Visual](#objetivo-visual)
   - [Paleta de Colores](#paleta-de-colores)
   - [Tipografía](#tipografía)
@@ -23,7 +23,7 @@
 
 Bienvenidos a la documentación oficial del diseño y experiencia de usuario para el proyecto **Biblioteca MariCarmen - Grupo 1**. Este documento presenta la identidad visual y los wireframes que guiarán el desarrollo de nuestra plataforma de gestión bibliotecaria, asegurando una experiencia coherente, intuitiva y funcional para todos los usuarios.
 
-## 🎨 Identidad Visual
+## 🎨 Look & Feel
 
 ### Objetivo Visual
 
