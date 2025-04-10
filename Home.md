@@ -21,3 +21,20 @@ Fuente principal: "Inter", sans-serif
 
 Estilo: Simple, moderna y altamente legible
 
+
+# Wireframes
+
+### Página principal del dashboard:
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/d52619f3-d391-4199-8cd8-0a15035a0570" />
+
+### Dashboard con permisos para importar CSV:
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/a5e0e75c-8305-4cf9-8d21-e15ce255c1e2" />
+
+### Dashboard búsqueda de documentos:
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/9b704719-daf3-4893-b827-faf139f86816" />
+
+### Dashboard Login:
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/c6d28bf0-916b-49de-b294-d1392b42edaa" />
+
+### Dashboard Editar Perfil:
+<img width="1026" alt="image" src="https://github.com/user-attachments/assets/15571615-32cc-489a-9547-67637295c1cc" />
