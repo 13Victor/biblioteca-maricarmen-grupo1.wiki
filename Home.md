@@ -1,40 +1,114 @@
-Bienvenidos a la wiki de biblioteca-maricarmen-grupo1!
+# 📚 Biblioteca MariCarmen - Grupo 1
 
-Aquí se presenta la documentación del Look & Feel y de los Wireframes para nuestro proyecto de Biblioteca Maricarmen.
+> Documentación oficial del diseño y experiencia de usuario para el proyecto de gestión bibliotecaria
 
-# Look & Feel
+## 📋 Índice de contenidos
 
-### 🧭 Objetivo Visual
-El diseño visual de esta biblioteca digital tiene como objetivo ofrecer una experiencia coherente, intuitiva y agradable tanto para usuarios generales como para administradores. Se busca una estética moderna, limpia y funcional, adaptada a distintos niveles de permisos para facilitar el acceso, la navegación y la gestión de contenidos dentro del sistema.
+- [Introducción](#introducción)
+- [Identidad Visual](#identidad-visual)
+  - [Objetivo Visual](#objetivo-visual)
+  - [Paleta de Colores](#paleta-de-colores)
+  - [Tipografía](#tipografía)
+- [Wireframes](#wireframes)
+  - [Dashboard Principal](#dashboard-principal)
+  - [Importación CSV](#importación-csv)
+  - [Búsqueda de Documentos](#búsqueda-de-documentos)
+  - [Pantalla de Login](#pantalla-de-login)
+  - [Edición de Perfil](#edición-de-perfil)
+- [Guías de Implementación](#guías-de-implementación)
+- [Principios de Diseño](#principios-de-diseño)
 
+## 📝 Introducción
 
-### 🌈 Paleta de Colores
+Bienvenidos a la documentación oficial del diseño y experiencia de usuario para el proyecto **Biblioteca MariCarmen - Grupo 1**. Este documento presenta la identidad visual y los wireframes que guiarán el desarrollo de nuestra plataforma de gestión bibliotecaria, asegurando una experiencia coherente, intuitiva y funcional para todos los usuarios.
 
-<img src="https://github.com/user-attachments/assets/0cce3645-e62a-43c2-acbf-e38a1d59a458" alt="Paleta de colores" style="width: 100%; height: auto;" />
+## 🎨 Identidad Visual
 
-Estos colores se utilizan estratégicamente para generar contraste, jerarquía visual y una experiencia agradable de lectura, con tonos suaves para fondos y colores más intensos para elementos interactivos y destacados.
+### Objetivo Visual
 
+Nuestra biblioteca digital está diseñada para proporcionar una experiencia:
 
-### 🔤 Tipografía
-Fuente principal: "Inter", sans-serif
-![image](https://github.com/user-attachments/assets/e8da417f-9874-46ad-943e-48b611b997de)
+- **Coherente**: Manteniendo elementos consistentes en toda la plataforma
+- **Intuitiva**: Facilitando la navegación y uso para usuarios de todos los niveles
+- **Agradable**: Con una estética moderna que invite a la exploración
+- **Adaptativa**: Ajustada a diferentes niveles de permisos y roles de usuario
 
-Estilo: Simple, moderna y altamente legible
+El enfoque estético combina un diseño minimalista con toques de color estratégicos, priorizando la funcionalidad y legibilidad para una óptima experiencia de usuario.
 
+### Paleta de Colores
 
-# Wireframes
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/0cce3645-e62a-43c2-acbf-e38a1d59a458" alt="Paleta de colores" style="width: 80%; max-width: 800px;" />
+</div>
 
-### Página principal del dashboard:
-<img width="1024" alt="image" src="https://github.com/user-attachments/assets/cd67a998-c31a-464c-bff2-5e77f85bd8d1" />
+#### Aplicación de colores
 
-### Dashboard con permisos para importar CSV:
-<img width="1024" alt="image" src="https://github.com/user-attachments/assets/e6fc044c-2904-48d5-a5e6-4f661a5ccccd" />
+| Color | Código HEX | Uso principal |
+|-------|------------|--------------|
+| Azul oscuro | `#2C4391` | Cabeceras, títulos principales |
+| Azul medio | `#4158A3` | Títulos secundarios y énfasis |
+| Azul claro | `#A8AFD8` | Énfasis en los títulos |
+| Blanco | `#FAFAFA` | Elementos principales, fondo |
+| Negro | `#232323` | Texto |
 
-### Dashboard búsqueda de documentos:
-<img width="1024" alt="image" src="https://github.com/user-attachments/assets/efdf1024-fdbc-499b-b775-4b6fe35d2b14" />
+Esta paleta ha sido cuidadosamente seleccionada para:
+- Optimizar la legibilidad con alto contraste
+- Establecer jerarquía visual clara
+- Diferenciar áreas funcionales
+- Mantener accesibilidad visual para usuarios con distintas capacidades
 
-### Dashboard Login:
-<img width="1024" alt="image" src="https://github.com/user-attachments/assets/d2c47ada-c221-47cb-b304-7b0e06ae48b9" />
+### Tipografía
 
-### Dashboard Editar Perfil:
-<img width="1024" alt="image" src="https://github.com/user-attachments/assets/c545bdd0-e5d0-424f-b104-72baa288371a" />
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/e8da417f-9874-46ad-943e-48b611b997de" alt="Tipografía Inter" style="width: 60%; max-width: 600px;" />
+</div>
+
+#### Fuente principal: "Inter", sans-serif
+
+Elegimos **Inter** por sus características excepcionales:
+- Alta legibilidad en pantallas de cualquier tamaño
+- Diseño moderno y neutral
+- Amplia variedad de pesos para establecer jerarquía
+- Excelente soporte de caracteres especiales
+- Rendimiento optimizado para web
+
+#### Usos específicos:
+
+| Estilo | Tamaño | Peso | Uso |
+|--------|--------|------|-----|
+| Título principal | 32px | 700 (Bold) | Encabezado de página |
+| Subtítulos | 28px | 600 (Semibold) | Encabezados principales |
+| Secciones | 24px | 600 (Semibold) | Secciones dentro de la página |
+| Cuerpo de texto | 16px | 400 (Regular) | Contenido general |
+
+## 📐 Wireframes
+
+### Página principal del dashboard
+
+<div align="center">
+  <img width="90%" alt="Dashboard Principal" src="https://github.com/user-attachments/assets/d52619f3-d391-4199-8cd8-0a15035a0570" />
+</div>
+
+### Dashboard con permisos para importar CSV
+
+<div align="center">
+  <img width="90%" alt="Importación CSV" src="https://github.com/user-attachments/assets/a5e0e75c-8305-4cf9-8d21-e15ce255c1e2" />
+</div>
+
+### Dashboard búsqueda de documentos
+
+<div align="center">
+  <img width="90%" alt="Búsqueda de Documentos" src="https://github.com/user-attachments/assets/9b704719-daf3-4893-b827-faf139f86816" />
+</div>
+
+### Dashboard Login
+
+<div align="center">
+  <img width="90%" alt="Pantalla de Login" src="https://github.com/user-attachments/assets/c6d28bf0-916b-49de-b294-d1392b42edaa" />
+</div>
+
+### Dashboard Editar Perfil
+
+<div align="center">
+  <img width="90%" alt="Edición de Perfil" src="https://github.com/user-attachments/assets/15571615-32cc-489a-9547-67637295c1cc" />
+</div>
