@@ -5,7 +5,7 @@
 ## 📋 Índice de contenidos
 
 - [Introducción](#introducción)
-- [Look & Feel](#identidad-visual)
+- [Look & Feel](#-look--feel)
   - [Objetivo Visual](#objetivo-visual)
   - [Paleta de Colores](#paleta-de-colores)
   - [Tipografía](#tipografía)
