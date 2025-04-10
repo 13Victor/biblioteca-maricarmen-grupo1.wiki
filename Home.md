@@ -112,3 +112,14 @@ Elegimos **Inter** por sus características excepcionales:
 <div align="center">
   <img width="90%" alt="Edición de Perfil" src="https://github.com/user-attachments/assets/15571615-32cc-489a-9547-67637295c1cc" />
 </div>
+
+### Error 403
+<div align="center">
+  <img width="90%" alt="Edición de Perfil" src="https://github.com/user-attachments/assets/bbe3c543-28df-4e06-9973-1b1ea18c229d" />
+</div>
+
+### Error 404
+<div align="center">
+  <img width="90%" alt="Edición de Perfil" src="https://github.com/user-attachments/assets/1caefe47-d4a2-4457-a105-78115a320b02" />
+</div>
+
