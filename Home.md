@@ -15,6 +15,8 @@
   - [Búsqueda de Documentos](#búsqueda-de-documentos)
   - [Pantalla de Login](#pantalla-de-login)
   - [Edición de Perfil](#edición-de-perfil)
+  - [Error 403](#error-403)
+  - [Error 404](#error-404)
 - [Guías de Implementación](#guías-de-implementación)
 - [Principios de Diseño](#principios-de-diseño)
 
@@ -115,11 +117,11 @@ Elegimos **Inter** por sus características excepcionales:
 
 ### Error 403
 <div align="center">
-  <img width="90%" alt="Edición de Perfil" src="https://github.com/user-attachments/assets/bbe3c543-28df-4e06-9973-1b1ea18c229d" />
+  <img width="90%" alt="Error 403" src="https://github.com/user-attachments/assets/bbe3c543-28df-4e06-9973-1b1ea18c229d" />
 </div>
 
 ### Error 404
 <div align="center">
-  <img width="90%" alt="Edición de Perfil" src="https://github.com/user-attachments/assets/1caefe47-d4a2-4457-a105-78115a320b02" />
+  <img width="90%" alt="Error 404" src="https://github.com/user-attachments/assets/1caefe47-d4a2-4457-a105-78115a320b02" />
 </div>
 
