@@ -10,7 +10,7 @@ El diseño visual de esta biblioteca digital tiene como objetivo ofrecer una exp
 
 ### 🌈 Paleta de Colores
 
-<img src="https://github.com/user-attachments/assets/82a0a8cb-96f9-4076-b822-550fdd0ffadf" alt="Paleta de colores" style="width: 100%; height: auto;" />
+<img src="https://github.com/user-attachments/assets/0cce3645-e62a-43c2-acbf-e38a1d59a458" alt="Paleta de colores" style="width: 100%; height: auto;" />
 
 Estos colores se utilizan estratégicamente para generar contraste, jerarquía visual y una experiencia agradable de lectura, con tonos suaves para fondos y colores más intensos para elementos interactivos y destacados.
 
