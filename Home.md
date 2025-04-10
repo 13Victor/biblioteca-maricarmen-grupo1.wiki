@@ -17,7 +17,7 @@
   - [Edición de Perfil](#edición-de-perfil)
   - [Error 403](#error-403)
   - [Error 404](#error-404)
-
+- [Importar Usuarios](#importar-usuarios)
 
 ## 📝 Introducción
 
@@ -123,4 +123,25 @@ Elegimos **Inter** por sus características excepcionales:
 <div align="center">
   <img width="90%" alt="Error 404" src="https://github.com/user-attachments/assets/1caefe47-d4a2-4457-a105-78115a320b02" />
 </div>
+
+# 📝 **Importación Masiva de Usuarios (CSV)**
+
+Para realizar la importación masiva de usuarios, es necesario contar con un archivo CSV con las siguientes cabeceras:
+
+| **Campo**   | **Descripción**                |
+|-------------|--------------------------------|
+| `nom`       | Nombre del usuario.            |
+| `cognom1`   | Primer apellido del usuario.   |
+| `cognom2`   | Segundo apellido del usuario.  |
+| `email`     | Correo electrónico del usuario.|
+| `telefon`   | Teléfono de contacto del usuario.|
+| `centre`    | Centro al que pertenece el usuario.|
+| `grup`     | Grupo al que pertenece el usuario. |
+
+## **Requisitos Importantes:**
+- **Campos Completos:** Todos los campos deben estar completos. Si alguna columna está vacía, el usuario no será importado.
+- **Validación de Datos:** Si se detecta algún error en una fila (como un formato incorrecto en el email o un número de teléfono mal ingresado), esa fila no se importará.
+
+Asegúrate de que todos los usuarios en el archivo cumplan con estos requisitos para evitar errores durante la importación.
+
 
