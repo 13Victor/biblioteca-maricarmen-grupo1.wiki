@@ -19,6 +19,10 @@
   - [Error 404](#error-404)
 - [Iniciar Sesión](#-iniciar-sesión)
 - [Importar Usuarios](#-importación-masiva-de-usuarios-csv)
+- [Búsqueda Automática de Libros por ISBN](#búsqueda-automática-de-libros-por-isbn)
+
+
+
 
 ## 📝 Introducción
 
@@ -155,3 +159,26 @@ Para realizar la importación masiva de usuarios, es necesario contar con un arc
 Asegúrate de que todos los usuarios en el archivo cumplan con estos requisitos para evitar errores durante la importación.
 
 
+# 📚 Búsqueda Automática de Libros por ISBN
+
+## Introducción
+
+En el panel de administración de la Biblioteca, se ha implementado una nueva funcionalidad que permite **buscar automáticamente información editorial** de un libro a partir de su ISBN.  
+Esta herramienta tiene como objetivo **agilizar el proceso de catalogación** y **reducir errores** al rellenar datos manualmente.
+
+
+## Funcionalidad
+
+Cuando un bibliotecario introduce un ISBN en el sistema, este:
+
+1. **Consulta primero la API de Google Books**.
+2. Si la búsqueda falla o el libro no existe en Google Books, **usa Open Library como fuente secundaria (fallback)**.
+3. Si alguna de las APIs devuelve datos, el sistema:
+   - Completa automáticamente:
+     - Título
+     - Autor(es)
+     - Editorial
+     - Número de páginas
+     - Año de publicación
+     - Descripción (si existe)
+4. Si ninguna API encuentra el ISBN, se notifica al usuario para la carga manual de datos.
