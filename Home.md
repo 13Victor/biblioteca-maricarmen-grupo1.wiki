@@ -171,8 +171,8 @@ Esta herramienta tiene como objetivo **agilizar el proceso de catalogación** y 
 
 Cuando un bibliotecario introduce un ISBN en el sistema, este:
 
-1. **Consulta primero la API de Google Books**.
-2. Si la búsqueda falla o el libro no existe en Google Books, **usa Open Library como fuente secundaria (fallback)**.
+1. **Consulta primero la API de Open Library**.
+2. Si la búsqueda falla o el libro no existe en Open Library, **usa Google Books como fuente secundaria (fallback)**.
 3. Si alguna de las APIs devuelve datos, el sistema:
    - Completa automáticamente:
      - Título
@@ -181,4 +181,5 @@ Cuando un bibliotecario introduce un ISBN en el sistema, este:
      - Número de páginas
      - Año de publicación
      - Descripción (si existe)
+     - URLs (si existe)
 4. Si ninguna API encuentra el ISBN, se notifica al usuario para la carga manual de datos.
